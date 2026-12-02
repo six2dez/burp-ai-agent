@@ -172,6 +172,15 @@ API Key: <your nvapi token>
 
 Leave extra headers empty unless your gateway requires them. The extension sends requests to `/v1/chat/completions` and uses the configured bearer token automatically.
 
+For the **Generic OpenAI-compatible** backend, enter the provider's `/v1` base URL; the extension appends `/chat/completions`, and **Test connection** reads `/models`. For example, [Morse](https://trymorse.ai/inference), a private OpenAI-compatible API whose catalog leads with uncensored open-weight models:
+
+```text
+Backend: Generic OpenAI-compatible
+Base URL: https://inference.trymorse.ai/v1
+Model: deepseek-ai/deepseek-v4.1-flash-uncensored
+API key (Bearer): <your Morse API key>
+```
+
 ### 5. Run Your First Analysis
 
 1. Browse a target through Burp Proxy.
