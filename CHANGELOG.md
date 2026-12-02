@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- **README** - added an example configuration for the Generic OpenAI-compatible backend with a hosted
+  `/v1` base URL (Morse).
+
 ## [1.1.0] - 2026-10-18
 
 ### Added
