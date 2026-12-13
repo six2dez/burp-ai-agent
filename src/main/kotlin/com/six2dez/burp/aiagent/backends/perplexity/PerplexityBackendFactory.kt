@@ -22,7 +22,10 @@ class PerplexityBackendFactory : AiBackendFactory {
             headersSelector = { it.perplexityHeaders },
             timeoutSelector = { it.perplexityTimeoutSeconds },
             streaming = false,
-            defaultHeaders = mapOf("Accept" to "application/json"),
+            defaultHeaders = mapOf(
+                "Accept" to "application/json",
+                "X-Pplx-Integration" to "burp-ai-agent",
+            ),
             healthCheckProvider = ::perplexityHealthCheck,
             // Perplexity's chat-completions endpoint is at the root, no /v1 prefix.
             chatCompletionsBasePath = "/chat/completions",
